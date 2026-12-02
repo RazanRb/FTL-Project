@@ -16,3 +16,7 @@ __pycache__/
 !/results/.gitkeep
 /data/metadata/*
 !/data/metadata/*_template.csv
+
+# Prevent accidental audio publication
+*.wav
+*.WAV
