@@ -1,0 +1,1 @@
+sample_id,source_name,license_status,grain_type,sample_mass_g,insect_species,insect_count,density_insects_per_kg,signal_type,sensor_model,sampling_rate_hz,channels,bit_depth,recording_duration_s,temperature_c,ambient_rh,grain_moisture,trial_id,recording_id,file_path,notes
