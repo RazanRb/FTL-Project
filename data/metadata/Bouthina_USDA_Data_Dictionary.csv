@@ -1,0 +1,13 @@
+Column,Description,Unit,Suggested_Role,Verification
+Unnamed: 0,Original row index (inferred),none,Exclude,Inferred
+Trial,Experimental trial block,none,Grouping variable,Source Data Key
+Species,Abbreviated scientific name of beetle species,none,Label or conditional input,Source Data Key
+Density,Proportional density in grain,insects/kg,Target,Source Data Key
+Av_Int,Mean interval between vibration pulses,seconds,Feature,Source Data Key
+Av_Dur,Mean duration of each vibration pulse,seconds,Feature,Source Data Key
+Count,Total vibration pulses in each recording,pulses,Feature,Source Data Key
+Freq,Mean peak frequency of each vibration pulse,kHz,Feature,Source Data Key
+ID,Individual observation name,none,Exclude,Source Data Key
+logInt,Log10 of Av_Int,log scale,Derived feature,Source Data Key and numerical check
+logCount,Log10 of Count,log scale,Derived feature,Source Data Key and numerical check
+logDur,Log10 of Av_Dur,log scale,Derived feature,Source Data Key and numerical check
