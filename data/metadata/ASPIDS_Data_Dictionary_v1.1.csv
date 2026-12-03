@@ -1,0 +1,57 @@
+Field,Logical_Type,Role,Definition_and_Limitations,Missing_Rows,Missing_Percentage,Observed_Example
+sample_id,text,Identifier,Generated file-level identifier; not a physical sample ID.,0,0.0,ASPIDS_00001
+source_name,text,Provenance,Dataset name.,0,0.0,ASPIDS
+source_url,URL,Provenance,Dataset landing page.,0,0.0,https://www.kaggle.com/datasets/dkadyrov/stored-product-insect-database-spidb-aspids
+license_status,text,Provenance,MIT declared on the Kaggle dataset Data Card; separate WAV copyright notice not located. Preserve applicable copyright and license notices on redistribution.,0,0.0,MIT - verified from Kaggle Data Card
+file_path,text,Identifier,Original WAV path in Kaggle; not portable.,0,0.0,/kaggle/input/datasets/dkadyrov/stored-product-insect-database-spidb-aspids/aspids/aspids/2023/05/30/2023_05_30_18_54_48.491_t00100/2023_05_30_18_54_48.491_t00100_Ch4_00003.wav
+file_name,text,Identifier,Original WAV basename.,0,0.0,2023_05_30_18_54_48.491_t00100_Ch4_00003.wav
+session_id,text,Grouping,Recording session identifier parsed from filename.,0,0.0,2023_05_30_18_54_48.491_t00100
+experiment_id,integer,Grouping,Original zero-based log row matched by reconstructed time.,0,0.0,20
+sensor_channel,integer,Acquisition,Original acquisition channel 4 or 5; not WAV channel count.,0,0.0,4
+segment_id,integer,Grouping,Segment number parsed from filename.,0,0.0,3
+grain_type,category,Research metadata,Original material label from matched experiment.,0,0.0,Flour
+original_target,category,Research metadata,Original target label from experiment log.,0,0.0,Callosobruchus maculatus
+insect_species,category,Research metadata,Target name including life stage when stated; not applicable for absence.,0,0.0,Callosobruchus maculatus
+insect_presence,integer 0/1,Target,Provisional experiment-level presence label; not window-level activity.,0,0.0,1
+sample_mass_g,number,Research metadata,Sample mass in grams; unavailable.,1128,100.0,
+insect_count,integer,Research metadata,Provisional zero for absence; positive counts not assigned.,1094,96.99,0.0
+density_insects_per_kg,number,Research metadata,Count divided by mass in kg only when both verified; unavailable.,1128,100.0,
+signal_type,category,Acquisition,Acoustic signal modality.,0,0.0,Acoustic
+sensor_type,category,Acquisition,Electret microphone per published setup.,0,0.0,Electret microphone
+sensor_location,category,Acquisition,Inside sample container per published setup.,0,0.0,Inside sample container
+sensor_mapping_status,text,Provenance,Published mapping support; not independently verified per session.,0,0.0,Supported by published system description
+sensor_model,text,Acquisition,Exact sensor model unknown in this metadata.,0,0.0,Unknown
+sampling_rate_hz,integer,Acquisition,Header sample rate in Hz.,0,0.0,24000
+channels,integer,Acquisition,Number of audio channels in individual WAV.,0,0.0,1
+bit_depth,integer,Acquisition,PCM bit depth from header subtype.,0,0.0,24
+audio_format,category,Acquisition,File container format.,0,0.0,WAV
+audio_subtype,category,Acquisition,PCM encoding subtype.,0,0.0,PCM_24
+recording_duration_s,number,Acquisition,Header duration in seconds.,0,0.0,416.68266666666665
+estimated_start,datetime text,Timing,Reconstructed start; not independently verified.,0,0.0,2023-05-30 19:08:41.856333333
+estimated_end,datetime text,Timing,Reconstructed end; not independently verified.,0,0.0,2023-05-30 19:15:38.539000000
+timing_status,text,Timing,Estimated reconstructed timing status.,0,0.0,Reconstructed - estimated
+temperature_c,number,Research metadata,Temperature in degrees Celsius; unavailable.,1128,100.0,
+ambient_rh,number,Research metadata,Ambient relative humidity percent; unavailable.,1128,100.0,
+grain_moisture,number,Research metadata,Grain moisture; unavailable; measurement basis unspecified.,1128,100.0,
+noise_condition,category,Research metadata,Noise condition from experiment log; not measured SNR.,0,0.0,Silence
+original_description,text,Research metadata,"Original experiment description, if supplied.",1014,89.89,4x
+header_status,text,Quality control,Audio header audit result.,0,0.0,Header check passed
+label_status,text,Quality control,Provisional label from reconstructed temporal match.,0,0.0,Provisional - reconstructed temporal match
+eligible_for_1s_window,boolean,Quality control,Header duration at least one second.,0,0.0,True
+training_status,text,Quality control,Research candidate with restricted validation; not approved training data.,0,0.0,Research candidate - restricted validation
+notes,text,Provenance,Limitations of labels and independence.,0,0.0,Experiment-level candidate label; insect activity per window not verified; experiment independence not established.
+Signal_Status,text,Quality control,Basic full-file signal audit result.,0,0.0,Basic signal check passed
+RMS,number,EDA only,Full-file root mean square normalized digital amplitude.,0,0.0,0.0046989973204149
+Peak_Amplitude,number,EDA only,Full-file maximum absolute normalized digital amplitude.,0,0.0,0.0730069875717163
+DC_Offset,number,EDA only,Full-file mean normalized digital amplitude.,0,0.0,-6.037846574006316e-07
+Std_Amplitude,number,EDA only,Full-file population standard deviation of normalized amplitude.,0,0.0,0.0046989972816241
+Zero_Sample_Percentage,number,Quality control,Percent of samples exactly zero.,0,0.0,0.0171193426172435
+Clipping_Percentage,number,Quality control,Percent of samples with absolute normalized amplitude at least 0.999; potential clipping indicator.,0,0.0,0.0
+potential_clipping,boolean,Quality control,Clipping_Percentage greater than zero.,0,0.0,False
+basic_signal_check_passed,boolean,Quality control,Signal_Status equals Basic signal check passed.,0,0.0,True
+eligible_for_exploratory_analysis,boolean,Quality control,Basic signal check passed and duration at least one second; both channels included.,0,0.0,True
+split_group_id,text,Grouping,Connected component of linked session and experiment IDs; keep together in partitioning.,0,0.0,ASPIDS_G015
+metadata_version,text,Provenance,Metadata release identifier; preserve as text.,0,0.0,1.1
+density_estimation_eligible,boolean,Quality control,False for all rows; density not verified.,0,0.0,False
+filtering_status,text,Provenance,Offline 500–6000 Hz EDA test; not deployment approval.,0,0.0,500-6000 Hz tested in offline EDA; not approved for deployment
+split_group_status,text,Grouping,Session-experiment linkage grouping; physical independence unverified.,0,0.0,Session-experiment linkage grouping; independence not established
