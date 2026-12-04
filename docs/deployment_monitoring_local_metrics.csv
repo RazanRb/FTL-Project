@@ -1,0 +1,3 @@
+file,mode,frames,windows,blocks,invalid_blocks,unprocessed_frames,raw_near_clip_samples,feature_inference_p95_ms,peak_sampled_python_rss_kib
+quiet_30s.wav,replay,1440000,30,3,0,0,0,2.1827192000728237,148984
+clicks_30s.wav,replay,1440000,30,3,0,0,0,1.987049700051102,148916
