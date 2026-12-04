@@ -1,0 +1,13 @@
+dataset,original_filename,source_version,repo_path,upload_status,notes
+ASPIDS,ASPIDS_Internal_Mic_Metadata_v1.1.csv,1.1,data/metadata/ASPIDS_Internal_Mic_Metadata_v1.1.csv,uploaded,1128x56
+ASPIDS,ASPIDS_Window_Features_EDA.csv,EDA,docs/aspids/ASPIDS_Window_Features_EDA.csv,uploaded,2932x23
+ASPIDS,ASPIDS_File_Features_EDA.csv,EDA,docs/aspids/ASPIDS_File_Features_EDA.csv,uploaded,432x17
+ASPIDS,ASPIDS_Session_Features_EDA.csv,EDA,docs/aspids/ASPIDS_Session_Features_EDA.csv,uploaded,307x16
+ASPIDS,ASPIDS_Experiment_Features_EDA.csv,EDA,docs/aspids/ASPIDS_Experiment_Features_EDA.csv,uploaded,44x15
+ASPIDS,ASPIDS_Filtered_Window_EDA.csv,EDA,docs/aspids/ASPIDS_Filtered_Window_EDA.csv,uploaded,2932x12
+ASPIDS,ASPIDS_Filtered_Experiment_EDA.csv,EDA,docs/aspids/ASPIDS_Filtered_Experiment_EDA.csv,uploaded,44x8
+ASPIDS,Bouthina_ASPIDS_Data_Audit_EDA.ipynb,original,notebooks/Bouthina_ASPIDS_Data_Audit_EDA.ipynb,pending,binary review
+Research,internal handoff,v2,,excluded,private
+Research,Word reports,various,,pending,embedded privacy review
+Rice,derived exports,v1,,held,rights unresolved
+Bug Bytes,derived exports,v1,,pending,source attribution review
