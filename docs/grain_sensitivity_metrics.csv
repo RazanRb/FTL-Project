@@ -1,0 +1,5 @@
+training,model,n,negative,positive,balanced_accuracy,macro_f1,TN,FP,FN,TP
+all_materials,LR_balanced,226,7,219,.795499,.593096,5,2,27,192
+all_materials,RF_plain,226,7,219,.497717,.490991,0,7,1,218
+rice_corn_only,LR_balanced,226,7,219,.947489,.661478,7,0,23,196
+rice_corn_only,RF_plain,226,7,219,.484018,.484018,0,7,7,212
