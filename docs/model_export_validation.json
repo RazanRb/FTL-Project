@@ -1,0 +1,24 @@
+{
+  "status": "numerical_parity_passed_not_external_accuracy",
+  "audio_vectors": 2160,
+  "audio_max_abs_error": 0.0,
+  "audio_class_agreement": 2160,
+  "density_rows": 159,
+  "density_max_abs_error": 0.0,
+  "density_synthetic_vectors": 100,
+  "density_synthetic_max_abs_error": 0.0,
+  "invalid_input_checks": 4,
+  "sklearn": "1.8.0",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "artifacts": {
+    "aspids_lr_augmented_experimental.json": {
+      "sha256": "d0afca0be6c035a2df1ec029a25c3bf0a4bceb985190efb3e21e348d6f7ad491",
+      "bytes": 2467
+    },
+    "usda_rf_density_experimental.json": {
+      "sha256": "a9ad44b102a6bbf849c64c90badfcee04eb1c558f390cd3521f9abd364d7acba",
+      "bytes": 292727
+    }
+  }
+}

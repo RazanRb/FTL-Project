@@ -1,0 +1,7 @@
+file,end_second,start_second,status,score,predicted
+quiet_30s.wav,10,0,experimental_unvalidated,0.9999999999962672,1
+quiet_30s.wav,20,10,experimental_unvalidated,0.9997032547863404,1
+quiet_30s.wav,30,20,experimental_unvalidated,0.9999999997800941,1
+clicks_30s.wav,10,0,experimental_unvalidated,0.9999999999986844,1
+clicks_30s.wav,20,10,experimental_unvalidated,0.9999999999975908,1
+clicks_30s.wav,30,20,experimental_unvalidated,0.9999966780831075,1
