@@ -1,0 +1,42 @@
+{
+  "status": "experimental_candidates_only",
+  "audio": {
+    "primary": "LR_full",
+    "protocol": "noise_gain_aug",
+    "features": 12,
+    "threshold": 0.5,
+    "C": 1,
+    "class_weight": "balanced",
+    "max_iter": 2000,
+    "random_state": 42,
+    "training_scenarios": [
+      "clean",
+      "gain_minus6",
+      "gain_plus6",
+      "noise20",
+      "noise10"
+    ],
+    "challenger": "LR_spectral/noise_gain_aug",
+    "clean_reference": "LR_no_crest/clean_only",
+    "selection_rule": "Among unfiltered configurations compare five identical scenarios; maximize minimum group balanced accuracy, then mean group balanced accuracy, then minimum file balanced accuracy. Chosen after inspecting reused folds; exploratory only.",
+    "artifact_status": "not refitted/exported; existing Pi JSON unchanged",
+    "target_validation": "pending"
+  },
+  "density": {
+    "primary": "RF_baseline_raw",
+    "features": [
+      "Av_Int",
+      "Av_Dur",
+      "Count",
+      "Freq"
+    ],
+    "n_estimators": 200,
+    "min_samples_leaf": 3,
+    "random_state": 42,
+    "n_jobs": 1,
+    "scope": "USDA whole wheat feature vectors; 5/20/40 insects/kg only",
+    "selection_rule": "Retain fixed baseline for simplicity and modest tuning benefit; not minimum MAE or RMSE",
+    "artifact_status": "not exported; no compatible live vibration feature input"
+  },
+  "source_archive_sha256": "f01ca576b38f72e8aebfda990a5d7e467ccd299cf143dc8fbffa3d82561617fa"
+}
